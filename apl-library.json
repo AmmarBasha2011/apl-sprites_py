@@ -1,0 +1,20 @@
+{
+  "name": "sprites_py",
+  "package": "sprites-py",
+  "version": "1.0.0",
+  "title": "مكتبة sprites_py — مكتبة sprites للغة APL للغة APL",
+  "description": "مكتبة sprites للغة APL. كلمات عربية للغة APL تلف حزمة sprites.",
+  "entry": "sprites_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sprites-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sprites_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sprites_py"
+}
